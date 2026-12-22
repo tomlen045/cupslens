@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+cupslens-article.html
+runs/
+scratch/
+*.log

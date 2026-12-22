@@ -1,0 +1,13 @@
+{
+ "verdicts": 11,
+ "act": 0,
+ "notice": 4,
+ "exit": 0,
+ "cupsd_procs": 1,
+ "port631": 0,
+ "cups_version": "2.3.4",
+ "printers": 0,
+ "logs_state": "empty",
+ "spool_state": "denied",
+ "conf_diff": 0
+}
